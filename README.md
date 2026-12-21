@@ -13,7 +13,7 @@
 | 01 早 | 1:26 | 6 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-01-v1.zip) | [GP5](GP5/01%20%E6%97%A9.gp5?raw=1) · [MIDI](MID/01%20%E6%97%A9.mid?raw=1) |
 | 02 泥河 | 5:50 | 16 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-02-v1.zip) | [GP5](GP5/02%20%E6%B3%A5%E6%B2%B3.gp5?raw=1) · [MIDI](MID/02%20%E6%B3%A5%E6%B2%B3.mid?raw=1) |
 | 03 平等云雾 | 1:26 | 7 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-03-v1.zip) | [GP5](GP5/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.gp5?raw=1) · [MIDI](MID/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.mid?raw=1) |
-| 04 采石 | 8:55 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-04-v2.zip) | [GP5](GP5/04%20%E9%87%87%E7%9F%B3.gp5?raw=1) · [MIDI](MID/04%20%E9%87%87%E7%9F%B3.mid?raw=1) |
+| 04 采石 | 8:55 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-04-v3.zip) | [GP5](GP5/04%20%E9%87%87%E7%9F%B3.gp5?raw=1) · [MIDI](MID/04%20%E9%87%87%E7%9F%B3.mid?raw=1) |
 | 05 山雀 | 3:19 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-05-v1.zip) | [GP5](GP5/05%20%E5%B1%B1%E9%9B%80.gp5?raw=1) · [MIDI](MID/05%20%E5%B1%B1%E9%9B%80.mid?raw=1) |
 | 06 绕越 | 2:45 | 11 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-06-v1.zip) | [GP5](GP5/06%20%E7%BB%95%E8%B6%8A.gp5?raw=1) · [MIDI](MID/06%20%E7%BB%95%E8%B6%8A.mid?raw=1) |
 | 07 河北墨麒麟 | 11:29 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-07-v1.zip) | [GP5](GP5/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.gp5?raw=1) · [MIDI](MID/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.mid?raw=1) |
