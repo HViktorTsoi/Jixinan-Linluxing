@@ -1,23 +1,8 @@
-# 万能青年旅店 · 冀西南林路行
+# 万能青年旅店 · 05 山雀
 
-八首歌的非官方乐队扒谱，按专辑顺序整理。每首都有可编辑的 **Logic Pro 工程**、**Guitar Pro 5 总谱**和 **Type 1 多轨 MIDI**。从《早》的六重奏到《郊眠寺》的弦乐尾声，谱面合计 100 条演奏轨、42,899 个起音。
+[《冀西南林路行》全专辑及其他七首](https://github.com/HViktorTsoi/Jixinan-Linluxing)
 
-[下载整张专辑的工程与谱子](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/heads/main.zip) · [只看 GP5](GP5/) · [只看 MIDI](MID/) · [打开工程的方法](#打开-logic-工程)
-
-## 曲目
-
-单曲 ZIP 包含该曲工程、乐器采样、GP5、MIDI 和使用说明。下表的演奏轨数按 MIDI 统计，不计全局速度轨和 Logic 中的静音占位轨。
-
-| 曲目 | 时长 | 演奏轨 | Logic 工程与谱子 | 单独下载 |
-|---|---:|---:|---|---|
-| 01 早 | 1:26 | 6 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/01_Zao.zip) | [GP5](GP5/01%20%E6%97%A9.gp5?raw=1) · [MIDI](MID/01%20%E6%97%A9.mid?raw=1) |
-| 02 泥河 | 5:50 | 16 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/02_Ni_He.zip) | [GP5](GP5/02%20%E6%B3%A5%E6%B2%B3.gp5?raw=1) · [MIDI](MID/02%20%E6%B3%A5%E6%B2%B3.mid?raw=1) |
-| 03 平等云雾 | 1:26 | 7 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/03_Ping_Deng_Yun_Wu.zip) | [GP5](GP5/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.gp5?raw=1) · [MIDI](MID/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.mid?raw=1) |
-| 04 采石 | 8:55 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/04_Cai_Shi.zip) | [GP5](GP5/04%20%E9%87%87%E7%9F%B3.gp5?raw=1) · [MIDI](MID/04%20%E9%87%87%E7%9F%B3.mid?raw=1) |
-| 05 山雀 | 3:19 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/05_Shan_Que.zip) | [GP5](GP5/05%20%E5%B1%B1%E9%9B%80.gp5?raw=1) · [MIDI](MID/05%20%E5%B1%B1%E9%9B%80.mid?raw=1) |
-| 06 绕越 | 2:45 | 11 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/06_Rao_Yue.zip) | [GP5](GP5/06%20%E7%BB%95%E8%B6%8A.gp5?raw=1) · [MIDI](MID/06%20%E7%BB%95%E8%B6%8A.mid?raw=1) |
-| 07 河北墨麒麟 | 11:29 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/07_Hebei_Mo_Qilin.zip) | [GP5](GP5/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.gp5?raw=1) · [MIDI](MID/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.mid?raw=1) |
-| 08 郊眠寺 | 9:41 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/releases/download/v1.0.0/08_Jiao_Mian_Si.zip) | [GP5](GP5/08%20%E9%83%8A%E7%9C%A0%E5%AF%BA.gp5?raw=1) · [MIDI](MID/08%20%E9%83%8A%E7%9C%A0%E5%AF%BA.mid?raw=1) |
+本包包含本曲的 Logic Pro 工程、Guitar Pro 总谱与多轨 MIDI。打开前请完整解压。
 
 ## 打开 Logic 工程
 
