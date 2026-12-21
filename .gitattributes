@@ -1,8 +1,0 @@
-*.mid binary
-*.gp5 binary
-*.wav binary
-*.sf2 binary
-*.plist binary
-ProjectData binary
-DisplayStateArchive binary
-*.command text eol=lf
