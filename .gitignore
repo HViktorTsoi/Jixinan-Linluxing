@@ -1,0 +1,11 @@
+.DS_Store
+._*
+**/Project File Backups/
+**/Autosave/
+**/WindowImage.jpg
+**/Bounces/
+**/Freeze Files/
+**/Undo Data/
+**/Ready/
+*.mp3
+*.mov
