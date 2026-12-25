@@ -4,9 +4,9 @@
 
 [下载整张专辑的工程与谱子](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/heads/main.zip) · [只看 GP5](GP5/) · [只看 MIDI](MID/) · [打开工程的方法](#打开-logic-工程)
 
-**[下载八首 GP5 乐谱（ZIP，2026-12-23 修订版）](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/gp5-20261223.zip)**
+**[下载八首乐谱（GP5 修订版和 GP 备选版，ZIP）](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/guitarpro-20261225.zip)**
 
-2026-12-23 修正了《采石》《山雀》《河北墨麒麟》的 GP5 端口与通道设置。如果旧版在 Guitar Pro 8 中打不开，请重新下载并解压到新目录，再从软件里打开相应的 `.gp5` 文件。
+2026-12-25 更新了八首谱的 MIDI 主通道和效果通道。请解压到新文件夹，先打开 `GP5` 内的谱。如果 Guitar Pro 8 打开或切换音轨时仍退出，可用乐谱包内 `GP` 文件夹的同名 `.gp` 看谱。备选版简化了复杂弯音和摇把曲线，未保留音量及声像自动化。Windows 版 Guitar Pro 8.1.5 b31 尚待实机复测。
 
 ## 曲目
 
@@ -14,14 +14,14 @@
 
 | 曲目 | 时长 | 演奏轨 | Logic 工程与谱子 | 单独下载 |
 |---|---:|---:|---|---|
-| 01 早 | 1:26 | 6 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-01-v1.zip) | [GP5](GP5/01%20%E6%97%A9.gp5?raw=1) · [MIDI](MID/01%20%E6%97%A9.mid?raw=1) |
-| 02 泥河 | 5:50 | 16 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-02-v1.zip) | [GP5](GP5/02%20%E6%B3%A5%E6%B2%B3.gp5?raw=1) · [MIDI](MID/02%20%E6%B3%A5%E6%B2%B3.mid?raw=1) |
-| 03 平等云雾 | 1:26 | 7 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-03-v1.zip) | [GP5](GP5/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.gp5?raw=1) · [MIDI](MID/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.mid?raw=1) |
-| 04 采石 | 8:55 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-04-v5.zip) | [GP5](GP5/04%20%E9%87%87%E7%9F%B3.gp5?raw=1) · [MIDI](MID/04%20%E9%87%87%E7%9F%B3.mid?raw=1) |
-| 05 山雀 | 3:19 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-05-v2.zip) | [GP5](GP5/05%20%E5%B1%B1%E9%9B%80.gp5?raw=1) · [MIDI](MID/05%20%E5%B1%B1%E9%9B%80.mid?raw=1) |
-| 06 绕越 | 2:45 | 11 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-06-v2.zip) | [GP5](GP5/06%20%E7%BB%95%E8%B6%8A.gp5?raw=1) · [MIDI](MID/06%20%E7%BB%95%E8%B6%8A.mid?raw=1) |
-| 07 河北墨麒麟 | 11:29 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-07-v6.zip) | [GP5](GP5/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.gp5?raw=1) · [MIDI](MID/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.mid?raw=1) |
-| 08 郊眠寺 | 9:41 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-08-v1.zip) | [GP5](GP5/08%20%E9%83%8A%E7%9C%A0%E5%AF%BA.gp5?raw=1) · [MIDI](MID/08%20%E9%83%8A%E7%9C%A0%E5%AF%BA.mid?raw=1) |
+| 01 早 | 1:26 | 6 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-01-v2.zip) | [GP5](GP5/01%20%E6%97%A9.gp5?raw=1) · [MIDI](MID/01%20%E6%97%A9.mid?raw=1) |
+| 02 泥河 | 5:50 | 16 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-02-v2.zip) | [GP5](GP5/02%20%E6%B3%A5%E6%B2%B3.gp5?raw=1) · [MIDI](MID/02%20%E6%B3%A5%E6%B2%B3.mid?raw=1) |
+| 03 平等云雾 | 1:26 | 7 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-03-v2.zip) | [GP5](GP5/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.gp5?raw=1) · [MIDI](MID/03%20%E5%B9%B3%E7%AD%89%E4%BA%91%E9%9B%BE.mid?raw=1) |
+| 04 采石 | 8:55 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-04-v6.zip) | [GP5](GP5/04%20%E9%87%87%E7%9F%B3.gp5?raw=1) · [MIDI](MID/04%20%E9%87%87%E7%9F%B3.mid?raw=1) |
+| 05 山雀 | 3:19 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-05-v3.zip) | [GP5](GP5/05%20%E5%B1%B1%E9%9B%80.gp5?raw=1) · [MIDI](MID/05%20%E5%B1%B1%E9%9B%80.mid?raw=1) |
+| 06 绕越 | 2:45 | 11 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-06-v3.zip) | [GP5](GP5/06%20%E7%BB%95%E8%B6%8A.gp5?raw=1) · [MIDI](MID/06%20%E7%BB%95%E8%B6%8A.mid?raw=1) |
+| 07 河北墨麒麟 | 11:29 | 17 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-07-v7.zip) | [GP5](GP5/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.gp5?raw=1) · [MIDI](MID/07%20%E6%B2%B3%E5%8C%97%E5%A2%A8%E9%BA%92%E9%BA%9F.mid?raw=1) |
+| 08 郊眠寺 | 9:41 | 13 | [单曲 ZIP](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/track-08-v2.zip) | [GP5](GP5/08%20%E9%83%8A%E7%9C%A0%E5%AF%BA.gp5?raw=1) · [MIDI](MID/08%20%E9%83%8A%E7%9C%A0%E5%AF%BA.mid?raw=1) |
 
 ## 打开 Logic 工程
 
