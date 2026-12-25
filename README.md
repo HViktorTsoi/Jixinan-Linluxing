@@ -4,6 +4,10 @@
 
 本包包含本曲的 Logic Pro 工程、Guitar Pro 总谱与多轨 MIDI。打开前请完整解压。
 
+## 打开乐谱
+
+本包中的 GP5 已修订 MIDI 通道。请解压到新文件夹，先打开 `GP5` 内的谱。如果 Guitar Pro 8 打开或切换音轨时仍退出，可用[八首乐谱包](https://github.com/HViktorTsoi/Jixinan-Linluxing/archive/refs/tags/guitarpro-20261225.zip)内 `GP` 文件夹的同名 `.gp` 看谱。备选版简化了复杂弯音和摇把曲线，未保留音量及声像自动化。Windows 版 Guitar Pro 8.1.5 b31 尚待实机复测。
+
 ## 打开 Logic 工程
 
 1. 在 Mac 上下载整包或单曲 ZIP，解压到准备用来工作的目录。保留 `.logicx` 包的内部结构。网页版点击工程目录只能看到包内文件。
